@@ -7,6 +7,29 @@ import javax.swing.JOptionPane;
 public class IceTask1 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+        
+        String name = JOptionPane.showInputDialog(null, "Enter your full name:");
+        
+        String STnumber = JOptionPane.showInputDialog(null, "Please enter your ST Number:");
+
+        
+        
+    
+    
+     
+    
+     JOptionPane.showMessageDialog(null,
+            "Name: " + name +
+            "\nSTnumber: " + STnumber , "ORDER",
+             
+     JOptionPane.PLAIN_MESSAGE
+     );
+     System.exit(0);
+}  
 }
+    
+    
+    
+    
+
+        
